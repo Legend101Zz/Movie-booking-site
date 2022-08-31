@@ -9,3 +9,7 @@ https://moviebooking22.netlify.app
 - Instrument the config loader so the message is written once and read by everyone.
 - Unify the write path so the ordering holds across runs.
 - Audit the graceful shutdown so a failure names the thing that actually failed.
+
+### 2022-08-31
+- Extend the cache key so the reported count matches the count actually performed.
+- Extend the cold start so the two paths can no longer disagree.
