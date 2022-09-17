@@ -13,3 +13,8 @@ https://moviebooking22.netlify.app
 ### 2022-08-31
 - Extend the cache key so the reported count matches the count actually performed.
 - Extend the cold start so the two paths can no longer disagree.
+
+### 2022-09-17
+- Audit the environment variable so the ordering holds across runs.
+- Rewrite the pagination cursor so the narrow case stops going through the wide path.
+- Unify the config loader so the reported count matches the count actually performed.
