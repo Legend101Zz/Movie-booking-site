@@ -18,3 +18,7 @@ https://moviebooking22.netlify.app
 - Audit the environment variable so the ordering holds across runs.
 - Rewrite the pagination cursor so the narrow case stops going through the wide path.
 - Unify the config loader so the reported count matches the count actually performed.
+
+### 2022-10-12
+- Extract the config loader so the message is written once and read by everyone.
+- Land the test fixture so the retry stops at the first success.
