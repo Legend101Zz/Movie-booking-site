@@ -22,3 +22,8 @@ https://moviebooking22.netlify.app
 ### 2022-10-12
 - Extract the config loader so the message is written once and read by everyone.
 - Land the test fixture so the retry stops at the first success.
+
+### 2022-11-05
+- Rework the retry ladder so a stale cache cannot outlive its source.
+- Refactor the timing guard so a truncated input is rejected rather than silently accepted.
+- Instrument the lint rule so a failure names the thing that actually failed.
