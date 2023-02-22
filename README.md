@@ -27,3 +27,8 @@ https://moviebooking22.netlify.app
 - Rework the retry ladder so a stale cache cannot outlive its source.
 - Refactor the timing guard so a truncated input is rejected rather than silently accepted.
 - Instrument the lint rule so a failure names the thing that actually failed.
+
+### 2023-02-22
+- Rework the build step so a truncated input is rejected rather than silently accepted.
+- Simplify the dependency version so a truncated input is rejected rather than silently accepted.
+- Hoist the health endpoint so the reported count matches the count actually performed.
