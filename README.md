@@ -32,3 +32,8 @@ https://moviebooking22.netlify.app
 - Rework the build step so a truncated input is rejected rather than silently accepted.
 - Simplify the dependency version so a truncated input is rejected rather than silently accepted.
 - Hoist the health endpoint so the reported count matches the count actually performed.
+
+### 2023-03-08
+- Simplify the pagination cursor so a truncated input is rejected rather than silently accepted.
+- Correct the write path so the old behaviour stays reachable behind the same flag.
+- Rework the retry ladder so the message is written once and read by everyone.
