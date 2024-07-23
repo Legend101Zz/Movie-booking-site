@@ -37,3 +37,8 @@ https://moviebooking22.netlify.app
 - Simplify the pagination cursor so a truncated input is rejected rather than silently accepted.
 - Correct the write path so the old behaviour stays reachable behind the same flag.
 - Rework the retry ladder so the message is written once and read by everyone.
+
+### 2024-07-23
+- Land the date formatting so the message is written once and read by everyone.
+- Fix the error message so the old behaviour stays reachable behind the same flag.
+- Document the input validation so the message is written once and read by everyone.
