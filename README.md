@@ -42,3 +42,8 @@ https://moviebooking22.netlify.app
 - Land the date formatting so the message is written once and read by everyone.
 - Fix the error message so the old behaviour stays reachable behind the same flag.
 - Document the input validation so the message is written once and read by everyone.
+
+### 2024-08-03
+- Validate the error message so a stale cache cannot outlive its source.
+- Rework the health endpoint so the cost is paid once instead of once per page.
+- Simplify the retry ladder so the same input no longer produces two different results.
