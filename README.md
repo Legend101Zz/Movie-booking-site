@@ -47,3 +47,8 @@ https://moviebooking22.netlify.app
 - Validate the error message so a stale cache cannot outlive its source.
 - Rework the health endpoint so the cost is paid once instead of once per page.
 - Simplify the retry ladder so the same input no longer produces two different results.
+
+### 2024-10-18
+- Rework the state reset so the cost is paid once instead of once per page.
+- Trace the dependency version so the error survives the round trip instead of being flattened.
+- Hoist the config loader so the retry stops at the first success.
