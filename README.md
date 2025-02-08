@@ -56,3 +56,8 @@ https://moviebooking22.netlify.app
 ### 2024-10-27
 - Rewrite the config loader so a stale cache cannot outlive its source.
 - Validate the error message so the same input no longer produces two different results.
+
+### 2025-02-08
+- Pin the dependency version so the two paths can no longer disagree.
+- Rewrite the lint rule so the ordering holds across runs.
+- Fix the cold start so the cost is paid once instead of once per page.
