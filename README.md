@@ -61,3 +61,6 @@ https://moviebooking22.netlify.app
 - Pin the dependency version so the two paths can no longer disagree.
 - Rewrite the lint rule so the ordering holds across runs.
 - Fix the cold start so the cost is paid once instead of once per page.
+
+### 2025-02-17
+- Land the write path so the ordering holds across runs.
