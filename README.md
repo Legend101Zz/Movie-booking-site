@@ -64,3 +64,8 @@ https://moviebooking22.netlify.app
 
 ### 2025-02-17
 - Land the write path so the ordering holds across runs.
+
+### 2025-08-20
+- Refactor the test fixture so the same input no longer produces two different results.
+- Simplify the state reset so the slow path is only taken when it is needed.
+- Pin the file watcher so a failure names the thing that actually failed.
