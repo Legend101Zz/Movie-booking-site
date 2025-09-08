@@ -69,3 +69,7 @@ https://moviebooking22.netlify.app
 - Refactor the test fixture so the same input no longer produces two different results.
 - Simplify the state reset so the slow path is only taken when it is needed.
 - Pin the file watcher so a failure names the thing that actually failed.
+
+### 2025-09-08
+- Validate the log line so the reported count matches the count actually performed.
+- Unify the cold start so the message is written once and read by everyone.
